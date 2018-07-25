@@ -77,4 +77,4 @@ Installation
 
 ----------
 
-
+for more [Read the remaining all chapters in detail  click here (https://aitoml.com)](https://aitoml.com/)
