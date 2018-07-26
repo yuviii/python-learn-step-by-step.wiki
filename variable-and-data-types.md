@@ -1,5 +1,6 @@
 
 **Variable and data types**
+============================
 Python basically has five data types
 
  1. Numbers
