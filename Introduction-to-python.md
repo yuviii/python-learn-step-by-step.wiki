@@ -44,7 +44,7 @@ Installation
 > https://anaconda.org/
 > Anaconda is a free and open source distribution of the Python and R programming languages for data science and machine learning related applications, that aims to simplify package management and deployment.
 
-**Lets begin with **
+**Lets begin with**
 
     print("hello world")
 
