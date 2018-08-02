@@ -85,14 +85,14 @@ example
     #!/usr/bin/python
     def printNumber( arg1, *varNumber ):
        "This prints a variable passed arguments"
-       print "Output is: "
-       print arg1
+       print ("Output is: ")
+       print (arg1)
        for var in varNumber:
-          print var
+          print (var)
        return;
     
-    printinfo( 10 )
-    printinfo( 70, 60, 50 )
+    printNumber( 10 )
+    printNumber( 70, 60, 50 )
 
 
 for more [Read the remaining all chapters in detail  click here (https://aitoml.com)](https://aitoml.com/)
