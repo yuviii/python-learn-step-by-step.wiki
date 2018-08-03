@@ -1,5 +1,4 @@
 
-**Anonymous functions **
 
 **Lambda Functions**
 
