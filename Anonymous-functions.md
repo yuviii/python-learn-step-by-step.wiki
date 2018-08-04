@@ -19,6 +19,7 @@ output
 15
 
 **Map Functions**
+
 Map function expects one argument as the function and other one iterable element like list or dictionary
 
 Example of Map
@@ -46,6 +47,7 @@ Output
 > ['yubaraj', 'hari', 'shyam', 'raju']
 
 **Filter Functions**
+
 Filter function expects the two arguments, one is function and another is iterable argument. The function applied to each element of the iterable data and return true or false.
 
 Basic declaration
