@@ -47,7 +47,7 @@ Tuples are a group of values like a list and are manipulated in similar ways. Bu
 Dictionaries in Python are lists of Key:Value pairs. This is a very powerful datatype to hold a lot of related information that can be associated through keys. The main operation of a dictionary is to extract a value based on the key name. Unlike lists, where index numbers are used, dictionaries allow the use of a key to access its members. Dictionaries can also be used to sort, iterate and compare data.
 
     student = {'name': 'hari', 'surname': 'pandey'}
-    studnet['name'] = 'shyam'  # set the value
+    student['name'] = 'shyam'  # set the value
     print (student['name']) # print the value.
     student['roll'] = 34 # Add a new key 'roll' with the associated value
     print (student.keys()) # print out a list of keys in the dictionary
