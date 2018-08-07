@@ -30,9 +30,11 @@ Simple Example of class
 **Output**
 
  Manita
+
  Python
 
 > **Explanation**
+
 > Here the class keyword represents the creating the class. By default empty constructor is created. There is two string type variable and two getters. Self passed in the function has basically no purpose, Its the conventions. Here student is object and from one class multiple objects can be created and are different from each other
 
 for more [Read in detail about class and inheritance click here (https://aitoml.com)](https://aitoml.com/python/class-in-python-with-detail-example-and-explanation/)
