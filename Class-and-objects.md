@@ -1,6 +1,6 @@
 **Classes**
 
-	Class in python are the basic building of creating the attributes and properties together. Here attributes refer to the variables and properties refers to the method.
+	> Class in python are the basic building of creating the attributes and properties together. Here attributes refer to the variables and properties refers to the method.
 	> The function defined inside the class are called methods
 
 Class Declaration in python
