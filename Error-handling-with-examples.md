@@ -36,3 +36,8 @@ Example
     finally:
     	#  this runs everytime
     	print("I am in finally")
+
+
+
+
+for more [Read in detail about Error handling examples and customs Exception click here (https://aitoml.com)](https://aitoml.com/python/exception-handling-in-python-with-details-and-example/)
