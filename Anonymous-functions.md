@@ -69,6 +69,8 @@ OutPut
 > [{'name': 'shyam', 'address': 'pokhara', 'course': 'java'}, {'name': 'raju', 'address': 'pokhara', 'course': 'python'}]
 
 Assignments
+
+
 Given 
   
         a = ['Hari', 'Shyam', 'rAm', 'Sharmila', 'SITA']
