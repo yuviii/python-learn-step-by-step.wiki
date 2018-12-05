@@ -70,10 +70,15 @@ OutPut
 
 Assignments
 Given 
-   a = ['Hari', 'Shyam', 'rAm', 'Sharmila', 'SITA']
+  
+        a = ['Hari', 'Shyam', 'rAm', 'Sharmila', 'SITA']
+
+
 1. Convert the items of the list a to lowercase using map function.
 2. show the items from the list having 4 character length.
 3. create the lambda function that shows the length of the list.
+
+
 for more [Read the remaining all chapters in detail  click here (https://aitoml.com)](https://aitoml.com/)
 
 
